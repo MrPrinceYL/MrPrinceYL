@@ -57,6 +57,5 @@ No game files are included; you bring your own disc.
 
 ## 🔭 Currently working on
 
-- Arcade History mode in the Tekken 5 recompilation
-- Several DualSense controllers at once in PS3-Dualsense
+- DualSense (& DS4) controllers natively on PS3 -> PS3-Dualsense
 - Polishing co-op and split screen in Devil Within
