@@ -35,9 +35,6 @@ No game files are included; you bring your own disc.
 
 ## 🔌 PS3 homebrew
 
-A driver that lets a USB Wi-Fi dongle replace the PS3's internal Wi-Fi, built from the console's
-kernel up: USB driver, chip init, WPA2 and the glue into the PS3 network stack. Runs in RAM only.
-
 | Project | What it is | Status |
 |---|---|---|
 | [**PS3-WiFi-Dongle**](https://github.com/MrPrinceYL/PS3-WiFi-Dongle) | USB Wi-Fi dongle driver for the PS3 (CFW): XMB network settings, WPA2, PSN and games over a Ralink RT5370 or Realtek RTL8192CU; hot-swap, fail-safe VSH plugin | v2.2.1, works on 4.84 CFW |
