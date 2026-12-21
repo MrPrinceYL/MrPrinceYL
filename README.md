@@ -2,11 +2,12 @@
 
 <p align="center">
   Developer who likes to take things apart and rebuild them.<br>
-  Reverse engineering &amp; static recompilation in <b>Rust</b> · security tools in <b>Python</b> · web prototypes
+  Reverse engineering &amp; static recompilation in <b>Rust</b> · PS3 kernel drivers in <b>C</b> · security tools in <b>Python</b> · web prototypes
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
@@ -31,6 +32,15 @@ No game files are included; you bring your own disc.
 | [**tekken3-recomp**](https://github.com/MrPrinceYL/tekken3-recomp) | Tekken 3 (PS1): R3000A code and overlays recompiled; PS1 runtime with GPU, SPU, CD-ROM, GTE, MDEC, HLE BIOS | Playable |
 | [**devilwithin-coop**](https://github.com/MrPrinceYL/devilwithin-coop) | Devil Within (Tekken 5's action mode) with local two-player co-op, split screen, mod menu | WIP |
 | [**tekken5-t3-merge**](https://github.com/MrPrinceYL/tekken5-t3-merge) | Mod bringing Dr. B, Ogre, True Ogre, Gon and Gun Jack from Tekken 3 into Tekken 5 | WIP |
+
+## 🔌 PS3 homebrew
+
+A driver that lets a USB Wi-Fi dongle replace the PS3's internal Wi-Fi, built from the console's
+kernel up: USB driver, chip init, WPA2 and the glue into the PS3 network stack. Runs in RAM only.
+
+| Project | What it is | Status |
+|---|---|---|
+| [**PS3-WiFi-Dongle**](https://github.com/MrPrinceYL/PS3-WiFi-Dongle) | USB Wi-Fi dongle driver for the PS3 (CFW): XMB network settings, WPA2, PSN and games over a Ralink RT5370 or Realtek RTL8192CU; hot-swap, fail-safe VSH plugin | v2.2.1, works on 4.84 CFW |
 
 ## 🛡️ Security tools
 
