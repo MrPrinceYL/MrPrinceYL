@@ -38,6 +38,7 @@ No game files are included; you bring your own disc.
 | Project | What it is | Status |
 |---|---|---|
 | [**PS3-WiFi-Dongle**](https://github.com/MrPrinceYL/PS3-WiFi-Dongle) | USB Wi-Fi dongle driver for the PS3 (CFW): XMB network settings, WPA2, PSN and games over a Ralink RT5370 or Realtek RTL8192CU; hot-swap, fail-safe VSH plugin | v2.2.1, works on 4.84 CFW |
+| [**PS3-Dualsense**](https://github.com/MrPrinceYL/PS3-Dualsense) | PS5 DualSense that behaves like a DualShock 3 on the PS3: kernel payloads patch the system's own HID gamepad driver; port 1, PS button, motion, rumble, battery, USB pairing, BT-to-USB handover on the same port | v3.0.0, works on 4.84 CFW (Cobra) |
 
 ## 🛡️ Security tools
 
@@ -57,4 +58,5 @@ No game files are included; you bring your own disc.
 ## 🔭 Currently working on
 
 - Arcade History mode in the Tekken 5 recompilation
+- Several DualSense controllers at once in PS3-Dualsense
 - Polishing co-op and split screen in Devil Within
