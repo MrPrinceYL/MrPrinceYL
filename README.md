@@ -33,7 +33,7 @@ No game files are included; you bring your own disc.
 | [**devilwithin-coop**](https://github.com/MrPrinceYL/devilwithin-coop) | Devil Within (Tekken 5's action mode) with local two-player co-op, split screen, mod menu | WIP |
 | [**tekken5-t3-merge**](https://github.com/MrPrinceYL/tekken5-t3-merge) | Mod bringing Dr. B, Ogre, True Ogre, Gon and Gun Jack from Tekken 3 into Tekken 5 | WIP |
 
-## 🔌 PS3 homebrew
+## 🔌 PS3 Homebrew
 
 | Project | What it is | Status |
 |---|---|---|
