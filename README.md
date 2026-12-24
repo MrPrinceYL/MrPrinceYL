@@ -38,7 +38,8 @@ No game files are included; you bring your own disc.
 | Project | What it is | Status |
 |---|---|---|
 | [**PS3-WiFi-Dongle**](https://github.com/MrPrinceYL/PS3-WiFi-Dongle) | USB Wi-Fi dongle driver for the PS3 (CFW): XMB network settings, WPA2, PSN and games over a Ralink RT5370 or Realtek RTL8192CU; hot-swap, fail-safe VSH plugin | v2.2.1, works on 4.84 CFW |
-| [**PS3-Dualsense**](https://github.com/MrPrinceYL/PS3-Dualsense) | PS5 DualSense that behaves like a DualShock 3 on the PS3: kernel payloads patch the system's own HID gamepad driver; port 1, PS button, motion, rumble, battery, USB pairing, BT-to-USB handover on the same port | v3.0.0, works on 4.84 CFW (Cobra) |
+| [**PS3-Dualsense**](https://github.com/MrPrinceYL/PS3-Dualsense) | PS5 DualSense that behaves like a DualShock 3 on the PS3: kernel payloads patch the system's own HID gamepad driver; port 1, PS button, motion, rumble, battery, USB pairing, BT-to-USB handover on the same port | v3.1.8, works on 4.84 CFW (Cobra) |
+| [**PS3-Headset-Output**](https://github.com/MrPrinceYL/PS3-Headset-Output) | All PS3 audio (XMB, games, videos, YouTube) in any USB headset, not only Sony's; the headset's volume wheel sets the level; optional PS2 emulator patch for game sound and a "Headset Volume" PS menu entry | Works on 4.84 CFW (Cobra) |
 
 ## 🛡️ Security tools
 
@@ -58,4 +59,5 @@ No game files are included; you bring your own disc.
 ## 🔭 Currently working on
 
 - DualSense (& DS4) controllers natively on PS3 -> PS3-Dualsense
+- USB headsets for all PS3 audio and PS2 games -> PS3-Headset-Output
 - Polishing co-op and split screen in Devil Within
