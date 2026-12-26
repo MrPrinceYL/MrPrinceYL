@@ -38,8 +38,8 @@ No game files are included; you bring your own disc.
 | Project | What it is | Status |
 |---|---|---|
 | [**PS3-WiFi-Dongle**](https://github.com/MrPrinceYL/PS3-WiFi-Dongle) | USB Wi-Fi dongle driver for the PS3 (CFW): XMB network settings, WPA2, PSN and games over a Ralink RT5370 or Realtek RTL8192CU; hot-swap, fail-safe VSH plugin | <a href="https://github.com/MrPrinceYL/PS3-WiFi-Dongle/releases/latest"><img src="https://img.shields.io/github/v/release/MrPrinceYL/PS3-WiFi-Dongle?label=&color=2FAF36" alt="latest release"></a> works on 4.84 CFW (Cobra) |
-| [**PS3-Dualsense**](https://github.com/MrPrinceYL/PS3-Dualsense) | PS5 DualSense and PS4 DualShock (experimental) that behave like a DualShock 3 on the PS3: kernel payloads patch the system's own HID gamepad driver; port 1, PS button, motion, rumble, battery, USB pairing, BT-to-USB handover on the same port | <a href="https://github.com/MrPrinceYL/PS3-Dualsense/releases/latest"><img src="https://img.shields.io/github/v/release/MrPrinceYL/PS3-Dualsense?label=&color=2FAF36" alt="latest release"></a> works on 4.84 CFW (Cobra) |
-| [**PS3-Headset-Output**](https://github.com/MrPrinceYL/PS3-Headset-Output) | All PS3 audio (XMB, games, videos, YouTube) in any USB headset, not only Sony's; the headset's volume wheel sets the level; HeadsetRGB app for its lighting (OpenRGB port); optional PS2 emulator patch for game sound and a "Headset Volume" PS menu entry | <a href="https://github.com/MrPrinceYL/PS3-Headset-Output/releases/latest"><img src="https://img.shields.io/github/v/release/MrPrinceYL/PS3-Headset-Output?label=&color=2FAF36" alt="latest release"></a> works on 4.84 CFW (Cobra) |
+| [**DualBridge**](https://github.com/MrPrinceYL/DualBridge) | PS5 DualSense, DualSense Edge and PS4 DualShock 4 natively on the PS3, with everything a DualShock 3 does: PS button, motion, rumble, battery, pairing and charging over USB; up to 7 controllers in any mix, in the XMB, PS3 and PS2 games | <a href="https://github.com/MrPrinceYL/DualBridge/releases/latest"><img src="https://img.shields.io/github/v/release/MrPrinceYL/DualBridge?label=&color=2FAF36" alt="latest release"></a> works on 4.84 CFW (Cobra) |
+| [**HeadsetRGB**](https://github.com/MrPrinceYL/HeadsetRGB) | All PS3 audio (XMB, games, videos, YouTube) in any USB headset, not only Sony's; the headset's volume wheel sets the level; its lighting set on the PS3 (OpenRGB port); optional PS2 emulator patch for game sound and a "Headset Volume" PS menu entry | <a href="https://github.com/MrPrinceYL/HeadsetRGB/releases/latest"><img src="https://img.shields.io/github/v/release/MrPrinceYL/HeadsetRGB?label=&color=2FAF36" alt="latest release"></a> works on 4.84 CFW (Cobra) |
 | [**PS3-PS2NetEMU-MCSlots**](https://github.com/MrPrinceYL/PS3-PS2NetEMU-MCSlots) | "Assign Slots" in the PS menu of PS2 games: swap the internal PS2 memory cards during the game, a feature the PS3's PS2 emulator has but never shows | <a href="https://github.com/MrPrinceYL/PS3-PS2NetEMU-MCSlots/releases/latest"><img src="https://img.shields.io/github/v/release/MrPrinceYL/PS3-PS2NetEMU-MCSlots?label=&color=2FAF36" alt="latest release"></a> works on 4.84 CFW (Cobra) |
 
 ## 🛡️ Security tools
@@ -59,6 +59,6 @@ No game files are included; you bring your own disc.
 
 ## 🔭 Currently working on
 
-- DualSense (& DS4) controllers natively on PS3 -> PS3-Dualsense
-- USB headsets for all PS3 audio and PS2 games -> PS3-Headset-Output
+- DualSense and DualShock 4 controllers natively on PS3 -> DualBridge
+- USB headsets for all PS3 audio and PS2 games -> HeadsetRGB
 - Polishing co-op and split screen in Devil Within
