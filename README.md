@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm MrPrinceYL 👋</h1>
+<h1 align="center">they call me MrPrinceYL</h1>
 
 <p align="center">
   Developer who likes to take things apart and rebuild them.<br>
@@ -59,6 +59,4 @@ No game files are included; you bring your own disc.
 
 ## 🔭 Currently working on
 
-- DualSense and DualShock 4 controllers natively on PS3 -> DualBridge
-- USB headsets for all PS3 audio and PS2 games -> HeadsetRGB
-- Polishing co-op and split screen in Devil Within
+- a secret homebrew app for the PS3
