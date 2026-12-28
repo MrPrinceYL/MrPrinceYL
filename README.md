@@ -1,5 +1,5 @@
-<img src="https://i.ibb.co/fYbfpXTW/HHV7-WP7-X-400x400.jpg" alt="HHV7WP7X 400x400" border="0">
-<h1 align="center">they call me MrPrinceYL</h1>
+<h1 align="center">some call me MrPrinceYL</h1>
+<div align="center"><img src="https://i.ibb.co/fYbfpXTW/HHV7-WP7-X-400x400.jpg" alt="HHV7WP7X 400x400" width="250"></div>
 
 <p align="center">
   Developer who likes to take things apart and rebuild them.<br>
